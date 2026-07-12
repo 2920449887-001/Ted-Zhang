@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ted Studio 工作室页面：品牌策略、视觉系统、数字体验与增长内容。" />
+  <title>Ted Studio® — Studio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <script>
+    (() => {
+      try {
+        const savedTheme = localStorage.getItem('ted-studio-theme');
+        document.documentElement.dataset.theme = savedTheme === 'dark' ? 'dark' : 'light';
+      } catch (error) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <div class="outer-frame">
+    <main class="page-shell">
+      <!-- =========================================================
+        GLOBAL NAV：全页统一导航，首屏与下方内容共用同一套栏目
+      ========================================================== -->
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Ted Studio 返回顶部">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>Ted Studio<sup>®</sup></span>
+        </a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="页面主导航">
+          <a data-nav class="is-active" href="#overview" aria-current="page"><span>01</span>概览</a>
+          <a data-nav href="#services"><span>02</span>服务</a>
+          <a data-nav href="#process"><span>03</span>流程</a>
+          <a data-nav href="#team"><span>04</span>协作</a>
+          <a data-nav href="#work"><span>05</span>案例</a>
+          <a data-nav href="#contact"><span>06</span>联系</a>
+        </nav>
+
+        <div class="top-actions">
+          <button class="theme-switch" type="button" data-theme-toggle aria-pressed="false" aria-label="切换至黑夜模式" title="切换至黑夜模式">
+            <svg class="theme-switch-icon theme-switch-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.2 15.3A8.4 8.4 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"></path>
+            </svg>
+            <svg class="theme-switch-icon theme-switch-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="3.7"></circle>
+              <path d="M12 2.2v2.1M12 19.7v2.1M2.2 12h2.1M19.7 12h2.1M5.1 5.1l1.5 1.5M17.4 17.4l1.5 1.5M18.9 5.1l-1.5 1.5M6.6 17.4l-1.5 1.5"></path>
+            </svg>
+            <span class="sr-only" data-theme-label>切换至黑夜模式</span>
+          </button>
+
+          <a class="pill pill-light top-cta" href="#contact">
+            <span class="avatar-dot" aria-hidden="true">TZ</span>
+            预约沟通 <span aria-hidden="true">↗</span>
+          </a>
+
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+            <span></span><span></span>
+            <span class="sr-only">打开导航</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- =========================================================
+        01 / HERO：说明工作室定位 + 核心价值 + 主转化按钮
+      ========================================================== -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+
+        <div class="hero-body">
+          <div class="hero-copy reveal">
+            <h1 id="hero-title">为成长中的品牌，<br />建立清晰、好用、<br />可扩展的设计系统。</h1>
+          </div>
+
+          <aside class="hero-aside reveal" aria-label="核心能力">
+            <p class="hero-aside-title">核心能力</p>
+            <ul>
+              <li>品牌策略与定位</li>
+              <li>视觉系统与内容设计</li>
+              <li>网站、产品与数字体验</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="pill pill-red" href="#work">查看案例 <span aria-hidden="true">↗</span></a>
+              <a class="pill pill-light" href="#contact">联系我 <span aria-hidden="true">↗</span></a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- =========================================================
+        02 / TRUST BAR：快速建立信任与合作范围认知
+      ========================================================== -->
+      <section class="trust-strip" aria-label="合作品牌与服务记录">
+        <div class="trust-intro">
+          <span class="asterisk" aria-hidden="true">✳</span>
+          <p>已完成 30+ 项品牌、网站与内容系统合作</p>
+        </div>
+        <div class="logo-cloud" aria-label="示例合作品牌">
+          <span>NOVA</span><span>FOLD</span><span>AXIS</span><span>NORTH</span><span>PULSE</span>
+        </div>
+      </section>
+      <!-- =========================================================
+        03 / OVERVIEW：解释工作室是谁、解决什么问题、结果如何
+      ========================================================== -->
+      <section class="section overview" id="overview" data-section>
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow"><span></span> Who we are / 工作室概览</p>
+            <h2>从“好看”向前一步，<br />把品牌、内容与体验<br /><em>连成一套系统。</em></h2>
+          </div>
+          <a class="text-link" href="#process">查看工作方法 <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="portrait-carousel reveal" data-portrait-carousel role="region" aria-roledescription="carousel" aria-label="创意协作视觉轮播">
+          <div class="portrait-rail" id="portrait-carousel-track" tabindex="0" aria-label="创意协作视觉，可左右滑动">
+          <figure class="portrait portrait-narrow" role="group" aria-roledescription="slide" aria-label="1 / 4"><img src="assets/portrait-01.jpg" alt="红色运动模糊风格创意肖像" /><figcaption>Art Direction</figcaption></figure>
+          <figure class="portrait" role="group" aria-roledescription="slide" aria-label="2 / 4"><img src="assets/portrait-02.jpg" alt="中性背景下的编辑风格肖像" /><figcaption>Brand Systems</figcaption></figure>
+          <figure class="portrait" role="group" aria-roledescription="slide" aria-label="3 / 4"><img src="assets/portrait-03.jpg" alt="浅蓝背景下的动态人物肖像" /><figcaption>Digital Experience</figcaption></figure>
+          <figure class="portrait portrait-narrow" role="group" aria-roledescription="slide" aria-label="4 / 4"><img src="assets/portrait-04.jpg" alt="橙色光影中的人物剪影" /><figcaption>Launch & Growth</figcaption></figure>
+          </div>
+
+          <div class="portrait-carousel-controls" aria-label="轮播控制">
+            <div class="portrait-carousel-progress" aria-hidden="true"><span></span></div>
+            <button class="portrait-carousel-button" type="button" data-carousel-prev aria-label="上一张" aria-controls="portrait-carousel-track">←</button>
+            <button class="portrait-carousel-button" type="button" data-carousel-next aria-label="下一张" aria-controls="portrait-carousel-track">→</button>
+          </div>
+          <p class="sr-only" data-carousel-status aria-live="polite"></p>
+        </div>
+
+        <div class="metrics reveal" aria-label="关键数字">
+          <article><strong>1%</strong><h3>精选合作</h3><p>控制并行项目数量，保证策略、设计与交付由核心角色持续参与。</p></article>
+          <article><strong>30+</strong><h3>项目交付</h3><p>覆盖品牌升级、官网、数字产品、发布活动与长期内容系统。</p></article>
+          <article><strong>100%</strong><h3>过程透明</h3><p>明确阶段、责任人、评审节点与交付标准，减少反复与信息差。</p></article>
+          <article><strong>8+</strong><h3>跨领域经验</h3><p>连接品牌、UX、视觉、内容与前端落地，让创意真正进入使用场景。</p></article>
+        </div>
+      </section>
+
+      <!-- =========================================================
+        04 / SERVICES：明确每项服务的职责、产出物与适用场景
+      ========================================================== -->
+      <section class="section theme-dark services" id="services" data-section>
+        <div class="section-head services-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span></span> Services / 服务分工</p>
+            <h2>我们的 <span class="title-chip" aria-hidden="true"></span> 服务</h2>
+          </div>
+          <p class="section-intro">四个模块既能独立推进，也能组合成完整项目。每个模块都定义负责人、边界、评审节点和最终交付物。</p>
+        </div>
+
+        <div class="service-list reveal">
+          <article class="service-item is-open">
+            <button type="button" aria-expanded="true">
+              <span class="service-no">01</span>
+              <span class="service-title">品牌策略与定位</span>
+              <span class="service-tags">研究 / 定位 / 信息架构</span>
+              <span class="service-toggle" aria-hidden="true">−</span>
+            </button>
+            <div class="service-detail">
+              <p><b>负责：</b>梳理目标用户、竞争差异、品牌主张与核心叙事，为后续设计建立判断标准。</p>
+              <p><b>交付：</b>洞察摘要、品牌定位、信息层级、核心文案方向、创意简报。</p>
+            </div>
+          </article>
+
+          <article class="service-item">
+            <button type="button" aria-expanded="false">
+              <span class="service-no">02</span>
+              <span class="service-title">视觉识别与内容系统</span>
+              <span class="service-tags">VI / Campaign / 模板</span>
+              <span class="service-toggle" aria-hidden="true">＋</span>
+            </button>
+            <div class="service-detail">
+              <p><b>负责：</b>把品牌策略转译为可识别、可复用、可扩展的视觉语言，并覆盖真实内容场景。</p>
+              <p><b>交付：</b>视觉方向、字体与色彩、图形语言、版式规范、社媒与活动模板。</p>
+            </div>
+          </article>
+
+          <article class="service-item">
+            <button type="button" aria-expanded="false">
+              <span class="service-no">03</span>
+              <span class="service-title">网站与数字体验</span>
+              <span class="service-tags">UX / UI / Prototype</span>
+              <span class="service-toggle" aria-hidden="true">＋</span>
+            </button>
+            <div class="service-detail">
+              <p><b>负责：</b>规划页面结构、用户路径与关键交互，兼顾品牌表达、信息效率和转化目标。</p>
+              <p><b>交付：</b>站点地图、线框图、界面设计、响应式规范、交互原型与前端标注。</p>
+            </div>
+          </article>
+
+          <article class="service-item">
+            <button type="button" aria-expanded="false">
+              <span class="service-no">04</span>
+              <span class="service-title">发布与增长内容</span>
+              <span class="service-tags">Launch / Motion / Content</span>
+              <span class="service-toggle" aria-hidden="true">＋</span>
+            </button>
+            <div class="service-detail">
+              <p><b>负责：</b>围绕发布节点设计传播节奏，把核心视觉延展到短视频、社媒、活动与销售场景。</p>
+              <p><b>交付：</b>发布主题、内容矩阵、关键视觉、动态样片、传播模板与上线清单。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================================================
+        05 / PROCESS：展示项目推进方式、责任归属与阶段验收
+      ========================================================== -->
+      <section class="section process" id="process" data-section>
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow"><span></span> Process / 工作流程</p>
+            <h2 class="process-title"><span>四个阶段，</span><span>每一步都有明确负责人。</span></h2>
+          </div>
+          <p class="section-intro dark-copy">项目不是“交给设计师等结果”，而是由双方共同做出一系列有依据的选择。</p>
+        </div>
+
+        <div class="process-grid reveal">
+          <article>
+            <span class="process-no">01</span>
+            <h3>定义问题</h3>
+            <p>确认目标、受众、范围与成功标准，冻结项目边界。</p>
+            <dl><div><dt>我方负责</dt><dd>研究、访谈、框架</dd></div><div><dt>客户负责</dt><dd>业务输入、决策人确认</dd></div></dl>
+          </article>
+          <article>
+            <span class="process-no">02</span>
+            <h3>确定方向</h3>
+            <p>以少量高质量方向完成视觉与体验的关键选择。</p>
+            <dl><div><dt>我方负责</dt><dd>概念、原型、论证</dd></div><div><dt>客户负责</dt><dd>集中反馈、方向选择</dd></div></dl>
+          </article>
+          <article>
+            <span class="process-no">03</span>
+            <h3>系统设计</h3>
+            <p>从核心页面或核心物料扩展为完整、统一的设计系统。</p>
+            <dl><div><dt>我方负责</dt><dd>设计、规范、测试</dd></div><div><dt>客户负责</dt><dd>内容、合规、业务验收</dd></div></dl>
+          </article>
+          <article>
+            <span class="process-no">04</span>
+            <h3>上线交付</h3>
+            <p>整理文件、培训使用者，并对上线后的关键问题复盘。</p>
+            <dl><div><dt>我方负责</dt><dd>交付、培训、QA</dd></div><div><dt>客户负责</dt><dd>上线、运营、数据回传</dd></div></dl>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================================================
+        06 / TEAM：说明协作角色，而非堆叠模糊的“全能团队”
+      ========================================================== -->
+      <section class="section team" id="team" data-section>
+        <div class="team-visual reveal">
+          <img src="assets/portrait-02.jpg" alt="Ted Studio 编辑风格人物视觉" />
+          <div class="team-stamp"><span>TED</span><small>STUDIO / 2026</small></div>
+        </div>
+
+        <div class="team-content reveal">
+          <p class="eyebrow"><span></span> Collaboration / 协作角色</p>
+          <h2>小团队，<br />角色不含糊。</h2>
+          <p class="team-lead">项目由核心负责人贯穿始终；涉及专项能力时，再按需引入研究、动效、文案与开发协作者。</p>
+          <div class="role-list">
+            <div><span>01</span><h3>Creative Lead</h3><p>把控策略、创意方向与最终质量。</p></div>
+            <div><span>02</span><h3>Design System</h3><p>负责视觉语言、组件与规范一致性。</p></div>
+            <div><span>03</span><h3>Experience Design</h3><p>负责信息结构、界面与交互体验。</p></div>
+            <div><span>04</span><h3>Delivery Partner</h3><p>按项目需要接入开发、动效与内容制作。</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+        07 / WORK：用案例结构说明“问题—动作—结果”
+      ========================================================== -->
+      <section class="section work" id="work" data-section>
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow"><span></span> Selected work / 精选案例</p>
+            <h2>不是展示风格，<br />而是展示解决问题的方法。</h2>
+          </div>
+          <a class="text-link" href="#contact">讨论你的项目 <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="work-grid reveal">
+          <a class="project project-wide" href="#contact" aria-label="NOVA 品牌系统案例">
+            <img src="assets/case-01.jpg" alt="黑白红几何品牌系统视觉" />
+            <div class="project-meta"><span>01 / Brand System</span><h3>NOVA：从分散视觉到统一品牌系统</h3><p>定位梳理 · 视觉识别 · 内容模板</p></div>
+          </a>
+          <a class="project" href="#contact" aria-label="ATLAS 数字体验案例">
+            <img src="assets/case-02.jpg" alt="蓝色玻璃质感数字产品视觉" />
+            <div class="project-meta"><span>02 / Digital Product</span><h3>ATLAS：重组复杂产品的信息层级</h3><p>UX · UI · Prototype</p></div>
+          </a>
+          <a class="project" href="#contact" aria-label="EMBER 发布活动案例">
+            <img src="assets/case-03.jpg" alt="橙红色发布活动视觉" />
+            <div class="project-meta"><span>03 / Launch Campaign</span><h3>EMBER：把一次发布扩展成内容矩阵</h3><p>Campaign · Motion · Social</p></div>
+          </a>
+        </div>
+      </section>
+
+      <!-- =========================================================
+        08 / CONTACT：收集项目关键信息，完成页面转化
+      ========================================================== -->
+      <section class="section theme-dark contact" id="contact" data-section>
+        <div class="contact-copy reveal">
+          <p class="eyebrow eyebrow-light"><span></span> Start a project / 发起合作</p>
+          <h2>带着问题来，<br />我们一起把它<br /><em>定义清楚。</em></h2>
+          <p>适合品牌升级、官网重构、产品发布与长期内容系统。请简单说明目标、时间和预算范围。</p>
+          <div class="contact-direct">
+            <a href="tel:18005276950">180 0527 6950</a>
+            <a href="mailto:hello@tedzhang.studio">hello@tedzhang.studio</a>
+          </div>
+        </div>
+
+        <form class="project-form reveal" id="project-form" novalidate>
+          <label>你的称呼<input name="name" autocomplete="name" required placeholder="怎么称呼你？" /></label>
+          <label>联系方式<input name="contact" required placeholder="邮箱或微信" /></label>
+          <label>项目类型
+            <select name="type" required>
+              <option value="">请选择</option>
+              <option>品牌策略与视觉升级</option>
+              <option>网站或数字产品</option>
+              <option>发布活动与内容系统</option>
+              <option>其他设计合作</option>
+            </select>
+          </label>
+          <label>项目简介<textarea name="brief" rows="5" required placeholder="目标、时间、预算范围，以及目前最棘手的问题。"></textarea></label>
+          <button class="submit-btn" type="submit">提交项目需求 <span aria-hidden="true">↗</span></button>
+          <p class="form-note">演示页面不会真实发送数据；提交后会显示交互反馈。</p>
+          <div class="form-success" role="status" aria-live="polite">收到啦。页面已完成演示提交，下一步可接入真实表单服务。</div>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <a class="brand brand-dark" href="#top">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>Ted Studio<sup>®</sup></span>
+        </a>
+        <p>Ted Zhang designed this in 2026.</p>
+        <a href="#top">返回顶部 ↑</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
